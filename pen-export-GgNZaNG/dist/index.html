@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>🎀</title>
+    
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>for tan ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Mali:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Mali',cursive;
+    background:linear-gradient(135deg,#ffe5ee,#ffd6e8);
+    overflow:hidden;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:#ff5f92;
+}
+
+/* pages */
+
+.page{
+    display:none;
+    width:100%;
+    height:100%;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    padding:20px;
+    text-align:center;
+}
+
+.page.active{
+    display:flex;
+}
+
+/* floating hearts */
+
+.heart{
+    position:absolute;
+    color:white;
+    animation:floatUp 5s linear infinite;
+    opacity:0.8;
+    pointer-events:none;
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(100vh);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-120vh);
+        opacity:0;
+    }
+}
+
+/* gift */
+
+.gift-box{
+    width:180px;
+    height:180px;
+    background:#ff8db4;
+    border-radius:25px;
+    position:relative;
+    box-shadow:0 15px 35px rgba(0,0,0,0.1);
+    animation:float 2s ease-in-out infinite;
+    z-index:5;
+}
+
+.gift-box::before{
+    content:"";
+    position:absolute;
+    width:28px;
+    height:180px;
+    background:white;
+    left:76px;
+}
+
+.gift-box::after{
+    content:"🎀";
+    position:absolute;
+    top:-42px;
+    left:48px;
+    font-size:70px;
+}
+
+@keyframes float{
+    0%{
+        transform:translateY(0px);
+    }
+    50%{
+        transform:translateY(-10px);
+    }
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+.open-btn{
+    margin-top:35px;
+    border:none;
+    background:white;
+    color:#ff5f92;
+    padding:14px 32px;
+    border-radius:20px;
+    font-size:17px;
+    font-family:'Mali',cursive;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+    transition:0.2s;
+    position:relative;
+    z-index:5;
+}
+
+.open-btn:active{
+    transform:scale(0.95);
+}
+
+/* safe */
+
+.safe{
+    background:rgba(255,255,255,0.7);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:30px;
+    width:320px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.08);
+}
+
+.safe h1{
+    font-weight:500;
+    margin-bottom:20px;
+    font-size:22px;
+    white-space:nowrap;
+}
+
+.display-box{
+    position:relative;
+    margin-bottom:20px;
+}
+
+.display{
+    height:60px;
+    background:white;
+    border-radius:20px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+    letter-spacing:8px;
+    transition:0.2s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.05);
+}
+
+.display.active{
+    transform:scale(1.03);
+}
+
+.hint{
+    margin-top:10px;
+    font-size:14px;
+    color:#ff93b5;
+    line-height:1.6;
+}
+
+.keypad{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:12px;
+}
+
+.key{
+    border:none;
+    background:white;
+    border-radius:18px;
+    height:60px;
+    font-size:22px;
+    color:#ff5f92;
+    font-family:'Mali',cursive;
+    box-shadow:0 4px 10px rgba(0,0,0,0.05);
+    transition:0.15s;
+}
+
+.key:active{
+    transform:scale(0.92);
+}
+
+/* popup */
+
+.popup{
+    position:fixed;
+    top:30px;
+    left:50%;
+    transform:translateX(-50%) translateY(-100px);
+    background:white;
+    color:#ff5f92;
+    padding:14px 24px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    font-size:15px;
+    opacity:0;
+    transition:0.4s;
+    z-index:999;
+}
+
+.popup.show{
+    opacity:1;
+    transform:translateX(-50%) translateY(0px);
+}
+
+/* card */
+
+.card{
+    background:rgba(255,255,255,0.7);
+    backdrop-filter:blur(10px);
+    width:340px;
+    padding:30px;
+    border-radius:30px;
+    box-shadow:0 10px 40px rgba(0,0,0,0.08);
+}
+
+.card h1{
+    font-size:24px;
+    margin-bottom:10px;
+}
+
+.date{
+    color:#ff8eb0;
+    margin-bottom:25px;
+}
+
+.timer{
+    font-size:22px;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.message-btn{
+    border:none;
+    background:#ff5f92;
+    color:white;
+    padding:14px 30px;
+    border-radius:20px;
+    font-size:16px;
+    font-family:'Mali',cursive;
+}
+
+/* message */
+
+.message{
+    background:rgba(255,255,255,0.7);
+    backdrop-filter:blur(10px);
+    width:350px;
+    padding:30px;
+    border-radius:30px;
+    line-height:2;
+    box-shadow:0 10px 40px rgba(0,0,0,0.08);
+    overflow-y:auto;
+    max-height:80vh;
+}
+
+.message h1{
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+.message p{
+    color:#ff6f9f;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="popup" id="popup">
+    รหัสไม่ถูกนะ 🥺
+</div>
+
+<!-- page 1 -->
+
+<div class="page active" id="page1">
+
+    <div class="gift-box"></div>
+
+    <button type="button"
+    class="open-btn"
+    onclick="openGift()">
+
+        กดตรงนี้สิ :)
+
+    </button>
+
+</div>
+
+<!-- page 2 -->
+
+<div class="page" id="page2">
+
+    <div class="safe">
+
+        <h1>ลองใส่วันเกิดแกสิ 🔐</h1>
+
+        <div class="display-box">
+
+            <div class="display" id="display">
+                ♡
+            </div>
+
+            <p class="hint">
+                ใส่วันที่กับเลขเดือน<br>
+                เเล้วเติม 0 หน้าเลขเดือนด้วยนะ ✨
+            </p>
+
+        </div>
+
+        <div class="keypad">
+
+            <button type="button" class="key" onclick="addNumber('1')">1</button>
+            <button type="button" class="key" onclick="addNumber('2')">2</button>
+            <button type="button" class="key" onclick="addNumber('3')">3</button>
+
+            <button type="button" class="key" onclick="addNumber('4')">4</button>
+            <button type="button" class="key" onclick="addNumber('5')">5</button>
+
+            <button type="button" class="key" onclick="addNumber('6')">6</button>
+
+            <button type="button" class="key" onclick="addNumber('7')">7</button>
+
+            <button type="button" class="key" onclick="addNumber('8')">8</button>
+
+            <button type="button" class="key" onclick="addNumber('9')">9</button>
+
+            <button type="button" class="key" onclick="clearPass()">⌫</button>
+
+            <button type="button" class="key" onclick="addNumber('0')">0</button>
+
+            <button type="button" class="key" onclick="checkPassword()">♡</button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- page 3 -->
+
+<div class="page" id="page3">
+
+    <div class="card">
+
+        <h1>วันที่เรารวบรวมความกล้าทักไปหาแก 💖</h1>
+
+        <div class="date">
+    24 February 2026 ✨
+    <br>
+    <span style="font-size:14px; color:#ff9bbd;">
+        แต่เรารู้จักกันมา 4 ปีแล้วนะ
+    </span>
+</div>
+
+        <div class="timer" id="timer"></div>
+
+        <button type="button"
+        class="message-btn"
+        onclick="openMessage()">
+
+            ลองกดอ่านสิ 💌
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- page 4 -->
+
+<div class="page" id="page4">
+
+    <div class="message">
+
+        <h1>
+            เรามีอะไรอยากบอกแกนิดนึง 💌
+            <br>
+            อ่านข้อความนี้ก่อนนะ :)
+        </h1>
+
+        <p>
+            จริงๆเราไม่รู้จะเริ่มพูดยังไงดี  
+            แต่มีบางอย่างที่เราอยากให้แกรู้ไว้มากๆ
+
+            <br><br>
+
+            ขอบคุณที่เข้ามาอยู่ในทุกๆวันของเรา  
+            ถึงบางทีเราอาจจะพูดไม่ค่อยเก่ง  
+            หรือบางครั้งอาจดูไม่ค่อยชัดเจนกับความรู้สึกตัวเอง  
+            แต่ทุกความรู้สึกที่มีให้แก มันจริงมากๆนะ
+
+            <br><br>
+
+            เราอาจจะมีแอบกลัวบ้างในบางครั้ง  
+            แต่เราก็อยากพยายามเพื่อแกนะ
+
+            <br><br>
+
+            เราอยากให้แกมีความสุขมากๆเลย  
+            แล้วทุกครั้งที่เห็นแกเศร้าหรือหมดกำลังใจ  
+            เราก็รู้สึกไม่ค่อยดีเท่าไหร่  
+            เพราะบางทีเราทำได้แค่คอยอยู่ข้างแกผ่านแชต
+
+            <br><br>
+
+            แต่จริงๆแล้ว เราอยากดูแลแกได้ดีกว่านี้นะ
+
+            <br><br>
+
+            เราชอบเวลาที่ได้คุยกับแก  
+            ชอบเวลาที่เห็นแกยิ้ม  
+            แล้วก็ชอบที่ตอนนี้มีแกอยู่ในทุกๆวันของเรา 🤍
+        </p>
+
+    </div>
+
+</div>
+
+<script>
+
+function openGift(){
+
+    document.getElementById("page1")
+    .classList.remove("active");
+
+    document.getElementById("page2")
+    .classList.add("active");
+}
+
+let password = "";
+
+const correctPassword = "2004";
+
+function addNumber(num){
+
+    if(password.length < 4){
+
+        password += num;
+
+        updateDisplay();
+    }
+}
+
+function updateDisplay(){
+
+    const display =
+    document.getElementById("display");
+
+    display.innerHTML =
+    password.length > 0
+    ? "♡ ".repeat(password.length)
+    : "♡";
+
+    display.classList.add("active");
+
+    setTimeout(()=>{
+        display.classList.remove("active");
+    },150);
+}
+
+function clearPass(){
+
+    password = password.slice(0,-1);
+
+    updateDisplay();
+}
+
+function showPopup(){
+
+    const popup =
+    document.getElementById("popup");
+
+    popup.classList.add("show");
+
+    setTimeout(()=>{
+        popup.classList.remove("show");
+    },1800);
+}
+
+function checkPassword(){
+
+    if(password === correctPassword){
+
+        document.getElementById("page2")
+        .classList.remove("active");
+
+        document.getElementById("page3")
+        .classList.add("active");
+
+    }else{
+
+        showPopup();
+
+        password = "";
+
+        updateDisplay();
+    }
+}
+
+const startDate =
+new Date("2026-02-24 00:00:00");
+
+function updateTimer(){
+
+    const now = new Date();
+
+    const diff = now - startDate;
+
+    const days =
+    Math.floor(diff / (1000*60*60*24));
+
+    const hours = Math.floor(
+        (diff % (1000*60*60*24))
+        / (1000*60*60)
+    );
+
+    const minutes = Math.floor(
+        (diff % (1000*60*60))
+        / (1000*60)
+    );
+
+    document.getElementById("timer")
+    .innerHTML =
+
+    `${days} วัน <br>
+     ${hours} ชั่วโมง ${minutes} นาที`;
+}
+
+setInterval(updateTimer,1000);
+
+updateTimer();
+
+function openMessage(){
+
+    document.getElementById("page3")
+    .classList.remove("active");
+
+    document.getElementById("page4")
+    .classList.add("active");
+}
+
+function createHeart(){
+
+    const heart =
+    document.createElement("div");
+
+    heart.classList.add("heart");
+
+    heart.innerHTML = "♡";
+
+    heart.style.left =
+    Math.random()*100 + "vw";
+
+    heart.style.fontSize =
+    Math.random()*20 + 15 + "px";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },5000);
+}
+
+setInterval(createHeart,350);
+
+</script>
+
+</body>
+</html>
+    
+  </body>
+  
+</html>
